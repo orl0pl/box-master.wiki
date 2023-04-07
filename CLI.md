@@ -1,5 +1,3 @@
-# CLI
-
 > ### ℹ️  **Info**
 > If you don't setted up, go back to [home page](https://github.com/orl0pl/box-master/wiki) and set up.
 
@@ -14,14 +12,14 @@ You will see something like this:
 █▄█ █▄█ █░█   █░▀░█ █▀█ ▄█ ░█░ ██▄ █▀▄   
 CLI Version: 0.1.0
 
- Available commands:
+Available commands:
 help, list, tree, create, move, delete, edit, quit 
  >
 ```
 Now you can write various commands.
 To see list of commands type `help`.
 
-Available commands:
+## Available commands:
 - `help` - print this message
 - `tree` - print the tree of boxes
 - `list` - list all boxes
