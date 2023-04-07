@@ -1,23 +1,18 @@
 Welcome to the box-master wiki!
 
-# Setup
+# How to set up
 
-## CLI
+1. The first step is to clone this repository.
+2. Run `npm install`
+3. Run `npm run cleanup`
 
-To start CLI write:
+To start CLI run:
 ```
-nodemon cli/cli.ts
+npm run cli
 ```
-
-You can find documentation on CLI Wiki page.
-
-***
-
-## Express API
-
-To start Express API server write:
+To start Express API run:
 ```
-nodemon api/api.ts
+npm run api-na
 ```
 
-You can find documentation on API Wiki page.
+You can find documentation here in wiki.
