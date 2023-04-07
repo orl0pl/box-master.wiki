@@ -1,6 +1,7 @@
 > ### ℹ️  **Info**
 > If you don't setted up, go back to [home page](https://github.com/orl0pl/box-master/wiki) and set up.
 
+> **If something is not clear, create issue.**
 ## GET `/boxes`
 
 This endpoint returns an array of all the boxes in the database. You can also apply filters to the boxes by using query parameters. For example, to filter all boxes with the name "example", use the following endpoint:
