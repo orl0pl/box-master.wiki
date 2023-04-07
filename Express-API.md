@@ -126,4 +126,3 @@ Include an `attributes` object in the `data` field with the attributes for the n
 
 This will create a new box with the name "New box" and the color "blue" at the root level.
 
-> ### If something is not clear, create issue.
