@@ -2,6 +2,21 @@
 > If you don't setted up, go back to [home page](https://github.com/orl0pl/box-master/wiki) and set up.
 
 > **If something is not clear, create issue.**
+
+# How to start
+
+To start the server run:
+```shell
+npm run api-na
+```
+You will see:
+```
+📦Box master server is running at: http://localhost:939
+```
+
+To change the port modify the `api.ts` in `api` folder `port` variable (on line 12).
+# API endpoints:
+
 ## GET `/boxes`
 
 This endpoint returns an array of all the boxes in the database. You can also apply filters to the boxes by using query parameters. For example, to filter all boxes with the name "example", use the following endpoint:
